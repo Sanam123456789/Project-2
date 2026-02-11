@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <input id="t" placeholder="Enter text here...">
+    <button onclick="speechSynthesis.speak(new SpeechSynthesisUtterance(t.value))">Speaker</button>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <textarea id="output" cols="30" rows="10" placeholder="Output will appear here..."></textarea>
+    <button onclick="speechSynthesis.speak(new SpeechSynthesisUtterance(output.value))">Speek</button>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <br>
+    <br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="n">
+        <button onclick="speechSynthesis.speak(new SpeechSynthesisUtterance(n.value))">Speak Name</button>
+    </form>
+</body>
+</html>
